@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نموذج الحجز</title>
+
+<style>
+/* التنسيق العام */
+body{
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    margin:0;
+    padding:0;
+    background-color:#fdfaf5;
+    color:#2c3e50;
+}
+/* الشعار */
+
+.logo{
+width:120px;
+height:auto;
+display:block;
+margin:10px auto;
+}
+/* الهيدر */
+header{
+    background-color:#2c3e50;
+    color:white;
+    padding:8px 0;
+    text-align:center;
+}
+
+header h1{
+    font-size:18px;
+    margin:0;
+}
+
+header p{
+    font-size:11px;
+    margin:2px 0 0 0;
+    opacity:0.8;
+}
+
+/* القائمة */
+.navbar{
+    background:#2c3e50;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin:0;
+    padding:10px 0;
+}
+
+.navbar li{
+    margin:5px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#fbe9e7;
+    padding:10px 15px;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    background:#2c3e50;
+    border-radius:6px;
+    color:white;
+}
+
+/* صندوق النموذج */
+.container{
+    max-width:700px;
+    margin:25px auto;
+    padding:25px;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+h2{
+    text-align:center;
+    color:#2c3e50;
+}
+
+/* الحقول */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, select{
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:5px;
+    font-size:13px;
+}
+
+/* الأزرار */
+.buttons{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    margin-top:10px;
+}
+
+button{
+    background:#2c3e50;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#2c3e50;
+}
+
+/* السوشال */
+.social{
+    text-align:center;
+    margin-top:20px;
+}
+
+.social img{
+    width:25px;
+    margin:5px;
+}
+
+/* الفوتر */
+footer{
+    background-color:#2c3e50;
+    color:#d7ccc8;
+    text-align:center;
+    padding:5px 0;
+    font-size:10px;
+    margin-top:20px;
+}
+</style>
+
+<script>
+function confirmBooking(){
+    alert("تم تأكيد طلبك ✅");
+}
+
+function closeForm(){
+    document.getElementById("bookingForm").reset();
+}
+</script>
+
+</head>
+
+<body>
+
+<header class="header">
+<img src="شعار صوره.png"  class="logo">
+<h1>نموذج الحجز</h1>
+<p>أفضل مكان لرعاية كلبك أثناء غيابك</p>
+</header>
+
+<nav class="navbar">
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف</a>
+<a href="salon.html">المنتجع</a>
+<a href="vet.html">الخدمات البيطرية</a>
+<a href="activities.html">الأنشطة</a>
+<a href="packages.html">الحزم</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">اتصل بنا</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+
+<div class="container">
+<h2>نموذج الحجز</h2>
+
+<form id="bookingForm">
+<input type="text" name="name" placeholder="الاسم" required>
+<input type="tel" name="phone" placeholder="رقم الهاتف" required>
+
+<select name="roomType" required>
+<option value="">نوع الغرفة</option>
+<option value="standard">غرفة استرخاء للكلاب</option>
+<option value="luxury">غرفة اقامة مريحة للكلاب</option>
+<option value="comfy">اماكن النوم المريحة</option>
+<option value="indoor"> منطقة لعب داخلية</option>
+</select>
+
+<select name="grooming">
+<option value="">صالة الحلاقة والمنتجع</option>
+<option value="">خدمات الحلاقة والتجميل للكلاب </option>
+<option value="bath">حمام كلاب</option>
+<option value="haircut">العناية بالاظافر والفراء </option>
+<option value="nails">حمام علاجي للكلاب </option>
+
+</select>
+
+<select name="vet">
+<option value="">الخدمات البيطرية</option>
+<option value="checkup">الفحص الصحة العامة </option>
+<option value="vaccination">التطعيمات الوقائية</option>
+<option value="emergency">الرعاية  الطارئة</option>
+<option value="vaccination">علاج الطفيليات</option>
+<option value="emergency">جراحة وعلاج الحالات الخاصة </option>
+</select>
+
+<select name="activities">
+<option value="">الأنشطة</option>
+<option value="play">اللعب في الحديقة</option>
+<option value="training">اللعب الجماعي للكلاب </option>
+<option value="swimming">سباحة والانتعاش</option>
+<option value="">كلبي المهذب </option>
+<option value="">العب بالكرة المطاطية</option>
+<option value="">تتبع الروائح</option>
+</select>
+
+
+<select name="activities">
+<option value="">الحزم</option>
+<option value="play">الحزم المخصصة </option>
+<option value="training">الحزم الكلاسيكية</option>
+<option value="swimming"> حزمة اليوم الواحد</option>
+<option value="">الحزمة المميزة</option>
+</select>
+
+
+<select name="activities">
+<option value="">الحزم المخصصة</option>
+<option value="play">الحزم المخصصة </option>
+<option value="training">حزم للإقامات الطويلة</option>
+<option value="swimming">اللعب في المساحات</option>
+<option value="">مساحات الرمال</option>
+<option value="">حزم للكلاب ذات الاحتياجات الخاصة
+</option>
+</select>
+<div class="buttons">
+<button type="button" onclick="confirmBooking()">تأكيد الحجز</button>
+<button type="button" onclick="closeForm()">إغلاق</button>
+</div>
+
+</form>
+</div>
+
+<footer>
+
+<p>جميع الحقوق محفوظة © لوفينغ هومز</p>
+
+<div class="socials">
+<a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+<a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+<a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/1234567890"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<p>© 2026 جميع الحقوق محفوظة </p>
+</footer>
+
+</body>
+</html>

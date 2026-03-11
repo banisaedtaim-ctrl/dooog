@@ -1,0 +1,119 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f2f2f2;
+direction:rtl;
+}
+
+/* الهيدر */
+
+header{
+background:#66014e;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* القائمة */
+
+nav{
+background:#66014e;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:18px;
+padding:8px 15px;
+border-radius:5px;
+}
+
+nav a:hover{
+background:#f204c3;
+}
+
+/* المحتوى */
+
+.container{
+width:85%;
+margin:auto;
+padding:30px;
+background:white;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* مربعات التواصل */
+
+.contact-boxes{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-top:20px;
+}
+
+.box{
+background:#f2f2f2;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.box:hover{
+transform:scale(1.05);
+}
+
+.box h3{
+color:#66014e;
+}
+
+/* نموذج التواصل */
+
+.contact-form{
+margin-top:30px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border-radius:5px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.contact-form textarea{
+height:120px;
+}
+
+.contact-form button{
+background:#66014e;
+color:white;
+padding:12px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+background:#f204c3;
+}
+
+/* الفوتر */
+
+footer{
+background:#66014e;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}

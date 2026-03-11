@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>اتصل بنا</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<header>
+    <header class="header">
+    <img src="شعار صوره.png" class="logo">
+    
+<h1>اتصل بنا</h1>
+
+</header>
+
+
+<nav>
+  
+<a href="index.html">الرئيسية</a>
+<a href="rooms.html">الغرف</a>
+<a href="salon.html">المنتجع</a>
+<a href="vet.html">الخدمات البيطرية</a>
+<a href="activities.html">الأنشطة</a>
+<a href="packages.html">الحزم</a>
+<a href="custom.html">الحزم المخصصة</a>
+<a href="contact.html">اتصل بنا</a>
+<a href="booking.html">احجز الآن</a>
+</nav>
+<a href="booking.html" class="book-btn">
+<i class="fa fa-calendar"></i> احجز الآن
+</a>
+
+<!-- القائمة الجانبية -->
+<div class="side-controls">
+
+<button onclick="zoom150()">تكبير 150%</button>
+<button onclick="zoom200()">تكبير 200%</button>
+<button onclick="zoom100()">تصغير 100%</button>
+<button onclick="openVideo()">فيديو</button>
+<button onclick="document.getElementById('sound.mp3').play()">
+تشغيل الصوت
+</button>
+
+<audio id="sound.mp3">
+<source src="sound.mp4" type="audio/mpeg">
+</audio>
+<button onclick="readPage()" class="read-btn"> قراءة الصفحة</button>
+<button onclick="stopReading()" class="stop-btn">إيقاف القراءة</button>
+</div>
+
+
+<div class="container">
+
+<h2>صفحة التواصل والحجز</h2>
+
+<form class="contact-form">
+
+
+<label><i class="fa fa-user"></i> الاسم الأول</label>
+<input type="text" name="firstname" placeholder="ادخل الاسم الأول" required>
+
+
+<label><i class="fa fa-user"></i> الاسم الثاني</label>
+<input type="text" name="secondname" placeholder="ادخل الاسم الثاني" required>
+
+
+<label><i class="fa fa-user"></i> اسم العائلة</label>
+<input type="text" name="lastname" placeholder="ادخل اسم العائلة" required>
+
+
+<label><i class="fa fa-envelope"></i> البريد الإلكتروني</label>
+<input type="email" name="email" placeholder="example@gmail.com" required>
+
+
+<label><i class="fa fa-phone"></i> رقم التواصل</label>
+<input type="tel" name="phone" placeholder="07xxxxxxxx" required>
+
+
+<label><i class="fa fa-calendar"></i> تاريخ الحجز</label>
+<input type="date" name="bookingdate" required>
+
+
+<label><i class="fa fa-dog"></i> اختر الخدمة</label>
+
+<select name="service">
+
+<option>الإقامة للكلاب</option>
+<option>الاستحمام والعناية</option>
+<option>الخدمات البيطرية</option>
+<option>الأنشطة واللعب</option>
+
+</select>
+
+
+<label><i class="fa fa-comment"></i> رسالة أو ملاحظات</label>
+
+<textarea rows="4" placeholder="اكتب ملاحظاتك هنا"></textarea>
+
+
+<button type="submit">
+<i class="fa fa-paper-plane"></i>
+إرسال الحجز
+</button>
+
+</form>
+
+</div>
+
+
+
+<footer>
+
+<p>جميع الحقوق محفوظة © لوفينغ هومز</p>
+
+<div class="socials">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+</div>
+
+</footer>
+
+
+</body>
+</html>
